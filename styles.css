@@ -1,0 +1,87 @@
+
+
+:root {
+  --deep-black: #000000;
+  --vibrant-orange: #FF6600;
+  --metallic-silver: #C0C0C0;
+}
+
+.bg-deep-black {
+  background-color: var(--deep-black);
+}
+
+.text-vibrant-orange {
+  color: var(--vibrant-orange);
+}
+
+.border-metallic-silver {
+  border-color: var(--metallic-silver);
+}
+
+
+/* FINISH FLOTANE */
+
+        @import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap');
+        
+        body {
+            font-family: 'Space Mono', monospace;
+            scroll-behavior: smooth;
+        }
+        
+        .product-card {
+            transition: all 0.3s ease;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(255, 102, 0, 0.2);
+        }
+        
+        .category-tech {
+            border-bottom: 3px solid #FF6600;
+        }
+        
+        .category-makeup {
+            border-bottom: 3px solid #C0C0C0;
+        }
+        
+        .nav-link:hover {
+            color: #FF6600;
+        }
+        
+        .orange-btn {
+            background-color: #FF6600;
+            transition: all 0.3s ease;
+        }
+        
+        .orange-btn:hover {
+            background-color: #e05a00;
+            transform: translateY(-2px);
+        }
+        
+        .newsletter-popup {
+            animation: slideIn 0.5s ease-out;
+        }
+        
+        @keyframes slideIn {
+            from {
+                transform: translateY(20px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+        
+        .testimonial-card {
+            transition: all 0.3s ease;
+        }
+        
+        .testimonial-card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+        }
+.faq-question {
+    cursor: pointer;
+}

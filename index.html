@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <title>To11ce</title>
+    <meta name="description" content="TO11CE es tu espacio global de innovación, moda y estilo. Encuentra ropa moderna, tecnológica y con identidad para el mundo entero.">
+    <meta name="keywords" content="TO11CE, moda, estilo, ropa, innovación, fashion, worldwide, tendencia, ecommerce">
+    <meta name="author" content="TO11CE - Worldwide">
+
+    <!-- Social Media (Open Graph) -->
+    <meta property="og:title" content="TO11CE Innovación y estilo en un solo lugar">
+    <meta property="og:description" content="Explora la colección de ropa y estilo de TO11CE, pensada para todos, en cualquier parte del mundo.">
+    <meta property="og:image" content="https://tudominio.com/assets/preview.jpg">
+    <meta property="og:url" content="https://tudominio.com">
+    <meta property="og:type" content="website">
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="TO11CE | Innovación y estilo en un solo lugar">
+    <meta name="twitter:description" content="Explora la colección global de moda y estilo en TO11CE.">
+    <meta name="twitter:image" content="https://tudominio.com/assets/preview.jpg">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="./src/output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Favicon -->
+    <link rel="icon" href="./assets/to11ceereal.png" type="image/png">
+    <link rel="apple-touch-icon" href="./assets/favicon.png">
+
+</head>
+
+<body class="bg-deep-black text-white">
+    <!-- Navigation -->
+    <nav class="bg-deep-black border-b border-metallic-silver fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <!-- Logo -->
+               <div class="flex items-center text-2xl font-bold">
+                    to
+                    <span class="text-vibrant-orange">11</span>
+                    ce
+                </div>
+   
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="nav-link text-metallic-silver hover:text-vibrant-orange transition">Inicio</a>
+                    <a href="#catalog" class="nav-link text-metallic-silver hover:text-vibrant-orange transition">Catálogo</a>
+                    <a href="#about" class="nav-link text-metallic-silver hover:text-vibrant-orange transition">Nosotros</a>
+                    <a href="#blog" class="nav-link text-metallic-silver hover:text-vibrant-orange transition">Blog</a>
+                    <a href="#contact" class="nav-link text-metallic-silver hover:text-vibrant-orange transition">Contacto</a>
+                    <a href="#faq" class="nav-link text-metallic-silver hover:text-vibrant-orange transition">FAQ</a>
+                </div>
+                
+                <!-- Cart and Search -->
+                <div class="flex items-center space-x-4">
+                    <button class="text-metallic-silver hover:text-vibrant-orange transition">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button class="relative text-metallic-silver hover:text-vibrant-orange transition">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="absolute -top-2 -right-2 bg-vibrant-orange text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">3</span>
+                    </button>
+                    <button class="md:hidden text-metallic-silver hover:text-vibrant-orange transition" id="mobile-menu-button">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="hidden md:hidden bg-deep-black absolute w-full" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home" class="block px-3 py-2 text-metallic-silver hover:text-vibrant-orange">Inicio</a>
+                <a href="#catalog" class="block px-3 py-2 text-metallic-silver hover:text-vibrant-orange">Catálogo</a>
+                <a href="#about" class="block px-3 py-2 text-metallic-silver hover:text-vibrant-orange">Nosotros</a>
+                <a href="#blog" class="block px-3 py-2 text-metallic-silver hover:text-vibrant-orange">Blog</a>
+                <a href="#contact" class="block px-3 py-2 text-metallic-silver hover:text-vibrant-orange">Contacto</a>
+                <a href="#faq" class="block px-3 py-2 text-metallic-silver hover:text-vibrant-orange">FAQ</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Banner -->
+    <section id="home" class="pt-32 pb-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-deep-black to-gray-900">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h1 class="text-4xl md:text-6xl font-bold mb-6">INNOVACIÓN Y ESTILO <span class="text-vibrant-orange">EN UN SOLO LUGAR</span></h1>
+                    <p class="text-metallic-silver mb-8 text-lg">Descubre los productos más avanzados en tecnología y los artículos de maquillaje más selectos.</p>
+                    <div class="flex space-x-4">
+                        <a href="#catalog" class="orange-btn text-white px-8 py-3 rounded-lg font-bold">Explorar Catálogo</a>
+                        <a href="#featured" class="border border-metallic-silver text-metallic-silver px-8 py-3 rounded-lg font-bold hover:bg-metallic-silver hover:text-deep-black transition">Ver Destacados</a>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Hero Image" class="rounded-lg shadow-2xl">
+                    <div class="absolute -bottom-6 -right-6 bg-vibrant-orange text-deep-black px-6 py-3 font-bold rounded-lg">
+                        <p class="text-xl">-20% Hoy</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="featured" class="py-16 px-4 sm:px-6 lg:px-8 bg-deep-black">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">PRODUCTOS DESTACADOS</h2>
+                <div class="w-20 h-1 bg-vibrant-orange mx-auto"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Product Card 1 -->
+                <div class="product-card bg-gray-900 rounded-lg overflow-hidden shadow-lg">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=764&q=80" alt="Smartwatch" class="w-full h-64 object-cover">
+                        <span class="category-tech absolute top-4 left-4 bg-deep-black text-vibrant-orange px-3 py-1 text-xs font-bold rounded-lg">TECNOLOGÍA</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-lg font-bold mb-2">Smartwatch Pro X9</h3>
+                        <div class="flex items-center mb-2 text-metallic-silver">
+                            <div class="flex text-vibrant-orange">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="text-xs ml-2">(124 reseñas)</span>
+                        </div>
+                        <p class="text-metallic-silver text-sm mb-4">Monitor de actividad avanzado con pantalla AMOLED y resistencia al agua 5ATM.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-xl font-bold">$249.99</span>
+                            <button class="orange-btn text-white px-4 py-2 rounded-lg text-sm font-bold">Añadir</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product Card 2 -->
+                <div class="product-card bg-gray-900 rounded-lg overflow-hidden shadow-lg">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1625772452859-1c03d5bf1137?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Makeup Palette" class="w-full h-64 object-cover">
+                        <span class="category-makeup absolute top-4 left-4 bg-deep-black text-metallic-silver px-3 py-1 text-xs font-bold rounded-lg">MAQUILLAJE</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-lg font-bold mb-2">Paleta de Sombras Pro</h3>
+                        <div class="flex items-center mb-2 text-metallic-silver">
+                            <div class="flex text-vibrant-orange">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="text-xs ml-2">(89 reseñas)</span>
+                        </div>
+                        <p class="text-metallic-silver text-sm mb-4">24 tonos altamente pigmentados de larga duración, ideal para looks diurnos y nocturnos.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-xl font-bold">$59.99</span>
+                            <button class="orange-btn text-white px-4 py-2 rounded-lg text-sm font-bold">Añadir</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product Card 3 -->
+                <div class="product-card bg-gray-900 rounded-lg overflow-hidden shadow-lg">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1556740738-b6a63e27c4df?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Wireless Earbuds" class="w-full h-64 object-cover">
+                        <span class="category-tech absolute top-4 left-4 bg-deep-black text-vibrant-orange px-3 py-1 text-xs font-bold rounded-lg">TECNOLOGÍA</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-lg font-bold mb-2">Audífonos Inalámbricos Z1</h3>
+                        <div class="flex items-center mb-2 text-metallic-silver">
+                            <div class="flex text-vibrant-orange">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span class="text-xs ml-2">(201 reseñas)</span>
+                        </div>
+                        <p class="text-metallic-silver text-sm mb-4">Cancelación de ruido activa, 30 horas de batería y resistencia al sudor IPX5.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-xl font-bold">$129.99</span>
+                            <button class="orange-btn text-white px-4 py-2 rounded-lg text-sm font-bold">Añadir</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product Card 4 -->
+                <div class="product-card bg-gray-900 rounded-lg overflow-hidden shadow-lg">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1625772452879-4d01f5f5814b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Makeup Brushes" class="w-full h-64 object-cover">
+                        <span class="category-makeup absolute top-4 left-4 bg-deep-black text-metallic-silver px-3 py-1 text-xs font-bold rounded-lg">MAQUILLAJE</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-lg font-bold mb-2">Kit de Pinceles Profesionales</h3>
+                        <div class="flex items-center mb-2 text-metallic-silver">
+                            <div class="flex text-vibrant-orange">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="text-xs ml-2">(156 reseñas)</span>
+                        </div>
+                        <p class="text-metallic-silver text-sm mb-4">Set de 12 pinceles premium con cerdas sintéticas de alta calidad y mango ergonómico.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-xl font-bold">$39.99</span>
+                            <button class="orange-btn text-white px-4 py-2 rounded-lg text-sm font-bold">Añadir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#catalog" class="orange-btn text-white px-8 py-3 rounded-lg font-bold inline-block">Ver Todos los Productos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="py-16 px-4 sm:px-6 lg:px-8 bg-gray-900">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">CATEGORÍAS DESTACADAS</h2>
+                <div class="w-20 h-1 bg-vibrant-orange mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Technology Category -->
+                <div class="relative rounded-lg overflow-hidden h-64">
+                    <img src="./assets/CategorioaTecgnologia.jpg" alt="Technology" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-deep-black to-transparent opacity-90"></div>
+                    <div class="absolute bottom-0 left-0 p-6 w-full">
+                        <div class="flex items-center mb-4">
+                            <i class="fas fa-microchip text-vibrant-orange text-3xl mr-3"></i>
+                            <h3 class="text-2xl font-bold">TECNOLOGÍA</h3>
+                        </div>
+                        <p class="text-metallic-silver mb-4">Descubre los últimos avances tecnológicos para tu hogar, trabajo y entretenimiento.</p>
+                        <a href="#catalog-tech" class="orange-btn text-white px-6 py-2 rounded-lg text-sm font-bold inline-block">Explorar</a>
+                    </div>
+                </div>
+                
+                <!-- Makeup Category -->
+                <div class="relative rounded-lg overflow-hidden h-64">
+                    <img src="./assets/Categoriamaquillaje.jpg" alt="Makeup" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-deep-black to-transparent opacity-90"></div>
+                    <div class="absolute bottom-0 left-0 p-6 w-full">
+                        <div class="flex items-center mb-4">
+                            <i class="fas fa-paint-brush text-metallic-silver text-3xl mr-3"></i>
+                            <h3 class="text-2xl font-bold">MAQUILLAJE</h3>
+                        </div>
+                        <p class="text-metallic-silver mb-4">Productos profesionales de maquillaje seleccionados para realzar tu belleza natural.</p>
+                        <a href="#catalog-makeup" class="bg-metallic-silver text-deep-black px-6 py-2 rounded-lg text-sm font-bold inline-block hover:bg-white transition">Explorar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Catalog -->
+    <section id="catalog" class="py-16 px-4 sm:px-6 lg:px-8 bg-deep-black">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">NUESTRO CATÁLOGO</h2>
+                <div class="w-20 h-1 bg-vibrant-orange mx-auto"></div>
+            </div>
+            
+            <div class="flex flex-wrap justify-center mb-12">
+                <button class="filter-btn px-6 py-2 mx-2 my-1 rounded-full category-tech border border-vibrant-orange text-vibrant-orange font-bold">Tecnología</button>
+                <button class="filter-btn px-6 py-2 mx-2 my-1 rounded-full category-makeup border border-metallic-silver text-metallic-silver font-bold">Maquillaje</button>
+                <button class="filter-btn px-6 py-2 mx-2 my-1 rounded-full bg-vibrant-orange text-deep-black border border-vibrant-orange font-bold">Todo</button>
+                <button class="filter-btn px-6 py-2 mx-2 my-1 rounded-full border border-white text-white font-bold">Ofertas</button>
+                <button class="filter-btn px-6 py-2 mx-2 my-1 rounded-full border border-white text-white font-bold">Más Vendidos</button>
+            </div>
+            
+            <!-- Technology Catalog -->
+            <div id="catalog-tech" class="mb-20">
+                <h3 class="text-2xl font-bold mb-6 flex items-center">
+                    <i class="fas fa-microchip text-vibrant-orange mr-3"></i>
+                    <span>TECNOLOGÍA</span>
+                </h3>
+                
+                <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
+                    <!-- Tech Product 1 -->
+                    <div class="product-card bg-gray-900 rounded-lg overflow-hidden shadow-lg">
+                        <div class="relative">
+                            <img src="https://images.unsplash.com/photo-1530893609608-32a9ef3aa95c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=764&q=80" alt="Mechanical Keyboard" class="w-full h-40 object-cover">
+                        </div>
+                        <div class="p-3">
+                            <h3 class="font-bold text-sm mb-1">Teclado Mecánico RGB</h3>
+                            <div class="flex items-center mb-1 text-metallic-silver text-xs">
+                                <div class="flex text-vibrant-orange">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                                <span class="ml-1">(87)</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="font-bold">$89.99</span>
+                                <button class="orange-btn text-white px-2 py-1 rounded text-xs font-bold">+</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Tech Product 2 -->
+                    <div class="product-card bg-gray-900 rounded-lg overflow-hidden shadow-lg">
+                        <div class="relative">
+                            <img src="https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=764&q=80" alt="Wireless Mouse" class="w-full h-40 object-cover">
+                        </div>
+                        <div class="p-3">
+                            <h3 class="font-bold text-sm mb-1">Mouse Inalámbrico</h3>
+                            <div class="flex items-center mb-1 text-metallic-silver text-xs">
+                                <div class="flex text-vibrant-orange">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                                <span class="ml-1">(64)</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="font-bold">$39.99</span>
+                                <button class="orange-btn text-white px-2 py-1 rounded text-xs font-bold">+</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Tech Product 3 -->
+                    <div class="product-card bg-gray-900 rounded-lg overflow-hidden shadow-lg">
+                        <div class="relative">
+                            <img src="https://images.unsplash.com/photo-1627376653969-7dad0f3ddc62?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="LED Strip" class="w-full h-40 object-cover">
+                        </div>
+                        <div class="p-3">
+                            <h3 class="font-bold text-sm mb-1">Tira LED RGB</h3>
+                            <div class="flex items-center mb-1 text-metallic-silver text-xs">
+                                <div class="flex text-vibrant-orange">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="ml-1">(132)</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="font-bold">$29.99</span>
+                                <button class="orange-btn text-white px-2 py-1 rounded text-xs font-bold">+</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Tech Product 4 -->
+                    <div class="product-card bg-gray-900 rounded-lg overflow-hidden shadow-lg">
+                        <div class="relative">
+                            <img src="https://images.unsplash.com/photo-1520390138845-fd2d229dd553?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=764&q=80" alt="4G Router" class="w-full h-40 object-cover">
+                        </div>
+                        <div class="p-3">
+                            <h3 class="font-bold text-sm mb-1">Router 4G Portátil</h3>
+                            <div class="flex items-center mb-1 text-metallic-silver text-xs">
+                                <div class="flex text-vibrant-orange">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                                <span class="ml-1">(45)</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="font-bold">$79.99</span>
+                                <button class="orange-btn text-white px-2 py-1 rounded text-xs font-bold">+</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Tech Product 5 -->
+                    <div class="product-card bg-gray-900 rounded-lg overflow-hidden shadow-lg">
+                        <div class="relative">
+                            <img src="https://images.unsplash.com/photo-1541807084-5c52b6b3adef?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="External HDD" class="w-full h-40 object-cover">
+                        </div>
+                        <div class="p-3">
+                            <h3 class="font-bold text-sm mb-1">Disco Duro 4TB</h3>
+                            <div class="flex items-center mb-1 text-metallic-silver text-xs">
+                                <div class="flex text-vibrant-orange">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                                <span class="ml-1">(112)</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="font-bold">$109.99</span>
+                                <button class="orange-btn text-white px-2 py-1 rounded text-xs font-bold">+</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Makeup Catalog -->
+            <div id="catalog-makeup">
+                <h3 class="text-2xl font-bold mb-6 flex items-center">
+                    <i class="fas fa-paint-brush text-metallic-silver mr-3"></i>
+                    <span>MAQUILLAJE</span>
+                </h3>
+                
+                <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
+                    <!-- Makeup Product 1 -->
+                    <div class="product-card bg-gray-900 rounded-lg overflow-hidden shadow-lg">
+                        <div class="relative">
+                            <img src="https://images.unsplash.com/photo-1572635148818-ef6fd45eb394?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Liquid Lipstick" class="w-full h-40 object-cover">
+                        </div>
+                        <div class="p-3">
+                            <h3 class="font-bold text-sm mb-1">Labial Líquido Mate</h3>
+                            <div class="flex items-center mb-1 text-metallic-silver text-xs">
+                                <div class="flex text-vibrant-orange">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="ml-1">(98)</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="font-bold">$19.99</span>
+                                <button class="orange-btn text-white px-2 py-1 rounded text-xs font-bold">+</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Makeup Product 2 -->
+                    <div class="product-card bg-gray-900 rounded-lg overflow-hidden shadow-lg">
+                        <div class="relative">
+                            <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Foundation" class="w-full h-40 object-cover">
+                        </div>
+                        <div class="p-3">
+                            <h3 class="font-bold text-sm mb-1">Base de Maquillaje</h3>
+                            <div class="flex items-center mb-1 text-metallic-silver text-xs">
+                                <div class="flex text-vibrant-orange">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                                <span class="ml-1">(76)</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="font-bold">$34.99</span>
+                                <button class="orange-btn text-white px-2 py-1 rounded text-xs font-bold">+</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Makeup Product 3 -->
+                    <div class="product-card bg-gray-900 rounded-lg overflow-hidden shadow-lg">
+                        <div class="relative">
+                            <img src="https://images.unsplash.com/photo-1595341888016-a392ef81b7de?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1479&q=80" alt="Mascara" class="w-full h-40 object-cover">
+                        </div>
+                        <div class="p-3">
+                            <h3 class="font-bold text-sm mb-1">Máscara de Pestañas</h3>
+                            <div class="flex items-center mb-1 text-metallic-silver text-xs">
+                                <div class="flex text-vibrant-orange">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                                <span class="ml-1">(104)</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="font-bold">$24.99</span>
+                                <button class="orange-btn text-white px-2 py-1 rounded text-xs font-bold">+</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Makeup Product 4 -->
+                    <div class="product-card bg-gray-900 rounded-lg overflow-hidden shadow-lg">
+                        <div class="relative">
+                            <img src="https://images.unsplash.com/photo-1625203850246-5e680a79491e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1444&q=80" alt="Highlighter" class="w-full h-40 object-cover">
+                        </div>
+                        <div class="p-3">
+                            <h3 class="font-bold text-sm mb-1">Iluminador en Polvo</h3>
+                            <div class="flex items-center mb-1 text-metallic-silver text-xs">
+                                <div class="flex text-vibrant-orange">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                                <span class="ml-1">(68)</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="font-bold">$28.99</span>
+                                <button class="orange-btn text-white px-2 py-1 rounded text-xs font-bold">+</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Makeup Product 5 -->
+                    <div class="product-card bg-gray-900 rounded-lg overflow-hidden shadow-lg">
+                        <div class="relative">
+                            <img src="https://images.unsplash.com/photo-1607602132700-068b4b1a0306?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Makeup Set" class="w-full h-40 object-cover">
+                        </div>
+                        <div class="p-3">
+                            <h3 class="font-bold text-sm mb-1">Set Completo Profesional</h3>
+                            <div class="flex items-center mb-1 text-metallic-silver text-xs">
+                                <div class="flex text-vibrant-orange">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="ml-1">(143)</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="font-bold">$89.99</span>
+                                <button class="orange-btn text-white px-2 py-1 rounded text-xs font-bold">+</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="py-16 px-4 sm:px-6 lg:px-8 bg-gray-900">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">LO QUE DICEN NUESTROS CLIENTES</h2>
+                <div class="w-20 h-1 bg-vibrant-orange mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card bg-deep-black p-6 rounded-lg shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-vibrant-orange">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-metallic-silver mb-6 italic">"El smartwatch Pro X9 superó todas mis expectativas. La batería dura increíblemente y la pantalla es increíblemente nítida."</p>
+                    <div class="flex items-center">
+                        <img src="./assets/carlos.jpg" alt="Carlos M." class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Carlos M.</h4>
+                            <p class="text-metallic-silver text-sm">Comprador Verificado</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card bg-deep-black p-6 rounded-lg shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-vibrant-orange">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-metallic-silver mb-6 italic">"La paleta de sombras tiene pigmentos increíbles. Los colores son exactamente como en la foto y se mezclan perfectamente."</p>
+                    <div class="flex items-center">
+                        <img src="./assets/ana.jpg" alt="Ana R." class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Ana R.</h4>
+                            <p class="text-metallic-silver text-sm">Compradora Verificada</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card bg-deep-black p-6 rounded-lg shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-vibrant-orange">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                    <p class="text-metallic-silver mb-6 italic">"El envío fue súper rápido y los audífonos tienen un sonido impresionante. La cancelación de ruido funciona de maravilla en la oficina."</p>
+                    <div class="flex items-center">
+                        <img src="./assets/David.jpg" alt="David L." class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">David L.</h4>
+                            <p class="text-metallic-silver text-sm">Comprador Verificado</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+   <!-- Newsletter fijo -->
+<section class="py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-gray-900 to-black relative">
+  <div class="max-w-4xl mx-auto text-center">
+    <h2 class="text-3xl font-bold mb-4">SUSCRÍBETE A NUESTRO NEWSLETTER</h2>
+    <p class="text-metallic-silver max-w-2xl mx-auto mb-6">
+      Recibe las últimas novedades, ofertas exclusivas y recomendaciones personalizadas.
+    </p>
+
+    <!-- Contenedor dinámico del mensaje -->
+    <div id="message-container" class="overflow-hidden transition-all duration-500 ease-in-out max-h-0 mb-4 text-center">
+        <p id="newsletter-message" 
+            class="inline-block bg-[#FF6600] text-white px-6 py-2 rounded-lg font-semibold shadow-md opacity-0 transition-opacity duration-500 max-w-[90%]">
+        </p>
+     </div>
+
+    <form id="newsletter-form" class="flex flex-col sm:flex-row justify-center max-w-xl mx-auto relative">
+      <input 
+        id="newsletter-email"
+        type="email" 
+        placeholder="Tu correo electrónico"
+        style="color: black;" 
+        class="bg-white px-6 py-3 rounded-l-lg sm:rounded-r-none rounded-r-lg mb-2 sm:mb-0 w-full focus:outline-none focus:ring-2 focus:ring-[#FF6600] placeholder-gray-500">
+
+      <button type="submit" class="orange-btn text-white px-8 py-3 rounded-r-lg sm:rounded-l-none rounded-l-lg font-bold">
+        Suscribirme
+      </button>
+    </form>
+  </div>
+</section>
+
+
+
+
+    <!-- About Us -->
+    <section id="about" class="py-16 px-4 sm:px-6 lg:px-8 bg-deep-black">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold mb-6">SOBRE <span class="text-vibrant-orange">NOSOTROS</span></h2>
+                    <p class="text-metallic-silver mb-6">En to11ce, fusionamos tecnología de vanguardia con productos de maquillaje selectos para ofrecerte lo mejor de ambos mundos. Nuestra misión es proporcionar productos innovadores que combinen estilo y funcionalidad.</p>
+                    <p class="text-metallic-silver mb-8">Fundada en 2023 por Vera Martín, hemos crecido rápidamente gracias a nuestro compromiso con la calidad y la satisfacción del cliente. Trabajamos directamente con los principales fabricantes para garantizar que recibas los productos más avanzados al mejor precio.</p>
+                    <a href="#contact" class="orange-btn text-white px-8 py-3 rounded-lg font-bold inline-block">Contáctanos</a>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <img src="./assets/SobreNosotros1.jpg" alt="Our Team" class="rounded-lg h-48 w-full object-cover">
+                    <img src="./assets/SobreNosotros2.jpg" alt="Our Office" class="rounded-lg h-48 w-full object-cover">
+                    <img src="./assets/SobreNosotros3.jpg" alt="Our Products" class="rounded-lg h-48 w-full object-cover">
+                    <img src="./assets/SobreNosotros4.jpg" alt="Happy Team" class="rounded-lg h-48 w-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-16 px-4 sm:px-6 lg:px-8 bg-gray-900">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">PREGUNTAS FRECUENTES</h2>
+                <div class="w-20 h-1 bg-vibrant-orange mx-auto"></div>
+            </div>
+            
+            <div class="space-y-4">
+                <!-- FAQ Item 1 -->
+                <div class="border-b border-metallic-silver pb-4">
+                    <button class="faq-question flex justify-between items-center w-full text-left focus:outline-none">
+                        <span class="font-bold">¿Cuánto tiempo tarda el envío?</span>
+                        <i class="fas fa-chevron-down text-vibrant-orange transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer mt-2 hidden">
+                        <p class="text-metallic-silver">Los envíos internacionales tardan entre 2 o 3 semanas hábiles, dependiendo del destino. Garantizamos al 100% que tu pedido llegará a la puerta de tu casa, seguro y en perfectas condiciones.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 2 -->
+                <div class="border-b border-metallic-silver pb-4">
+                    <button class="faq-question flex justify-between items-center w-full text-left focus:outline-none">
+                        <span class="font-bold">¿Qué métodos de pago aceptan?</span>
+                        <i class="fas fa-chevron-down text-vibrant-orange transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer mt-2 hidden">
+                        <p class="text-metallic-silver">Aceptamos todas las principales tarjetas de crédito/débito (Visa, MasterCard, American Express), PayPal y  transferencias bancarias.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 3 -->
+                <div class="border-b border-metallic-silver pb-4">
+                    <button class="faq-question flex justify-between items-center w-full text-left focus:outline-none">
+                        <span class="font-bold">¿Puedo devolver un producto?</span>
+                        <i class="fas fa-chevron-down text-vibrant-orange transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer mt-2 hidden">
+                        <p class="text-metallic-silver">Sí, ofrecemos devoluciones dentro de los 30 días posteriores a la recepción del producto. El artículo debe estar en su estado original, sin usar y en su embalaje original.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 4 -->
+                <div class="border-b border-metallic-silver pb-4">
+                    <button class="faq-question flex justify-between items-center w-full text-left focus:outline-none">
+                        <span class="font-bold">¿Los productos de maquillaje son hipoalergénicos?</span>
+                        <i class="fas fa-chevron-down text-vibrant-orange transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer mt-2 hidden">
+                        <p class="text-metallic-silver">La mayoría de nuestros productos de maquillaje son hipoalergénicos y no comedogénicos. Sin embargo, siempre recomendamos revisar los ingredientes si tienes alergias específicas o realizar una prueba en una pequeña área primero.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 5 -->
+                <div class="border-b border-metallic-silver pb-4">
+                    <button class="faq-question flex justify-between items-center w-full text-left focus:outline-none">
+                        <span class="font-bold">¿Ofrecen garantía en los productos tecnológicos?</span>
+                        <i class="fas fa-chevron-down text-vibrant-orange transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer mt-2 hidden">
+                        <p class="text-metallic-silver">Todos nuestros productos tecnológicos cuentan con la garantía del fabricante, generalmente de 1 año para la mayoría de los artículos. Algunos productos premium incluyen garantías extendidas de hasta 2 o 3 años, para que compres con total tranquilidad.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-16 px-4 sm:px-6 lg:px-8 bg-deep-black">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12">
+            <div>
+                <h2 class="text-3xl font-bold mb-6">CONTÁCTANOS</h2>
+                <p class="text-metallic-silver mb-8">¿Tienes alguna pregunta? ¿Necesitas asistencia con tu pedido? Nuestro equipo de atención al cliente está listo para ayudarte.</p>
+                <div class="space-y-6">
+                <div class="flex items-start">
+                    <i class="fas fa-phone-alt text-vibrant-orange mt-1 mr-4"></i>
+                    <div>
+                    <h4 class="font-bold">Teléfono</h4>
+                    <p class="text-metallic-silver">+51 932-527-611</p>
+                    <p class="text-metallic-silver text-xs">Lunes a Viernes, 9AM - 6PM</p>
+                    </div>
+                </div>
+                <div class="flex items-start">
+                    <i class="fas fa-envelope text-vibrant-orange mt-1 mr-4"></i>
+                    <div>
+                    <h4 class="font-bold">Email</h4>
+                    <p class="text-metallic-silver">tikky.shoppe@gmail.com</p>
+                    <p class="text-metallic-silver text-xs">Respuesta en menos de 24 horas</p>
+                    </div>
+                </div>
+                </div>
+            </div>
+            <div>
+                <form id="contact-form" class="bg-gray-900 p-8 rounded-lg shadow-lg">
+                    <div class="grid md:grid-cols-2 gap-4 mb-4">
+                        <div>
+                        <label for="contact-name" class="block text-metallic-silver text-sm font-bold mb-2">Nombre</label>
+                        <input type="text" id="contact-name" name="name" class="w-full bg-deep-black border border-metallic-silver rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-vibrant-orange">
+                        </div>
+                        <div>
+                        <label for="contact-email" class="block text-metallic-silver text-sm font-bold mb-2">Email</label>
+                        <input type="email" id="contact-email" name="email" class="w-full bg-deep-black border border-metallic-silver rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-vibrant-orange">
+                        </div>
+                    </div>
+                    <div class="mb-4">
+                        <label for="contact-subject" class="block text-metallic-silver text-sm font-bold mb-2">Asunto</label>
+                        <input type="text" id="contact-subject" name="subject" class="w-full bg-deep-black border border-metallic-silver rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-vibrant-orange">
+                    </div>
+                    <div class="mb-6">
+                        <label for="contact-message" class="block text-metallic-silver text-sm font-bold mb-2">Mensaje</label>
+                        <textarea id="contact-message" name="message" rows="4" class="w-full bg-deep-black border border-metallic-silver rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-vibrant-orange"></textarea>
+                    </div>
+                    <button type="submit" class="orange-btn w-full text-white py-3 rounded-lg font-bold">Enviar Mensaje</button>
+                </form>
+
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Preview -->
+<section id="blog" class="py-16 px-4 sm:px-6 lg:px-8 bg-gray-900">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center mb-16">
+      <h2 class="text-3xl font-bold mb-4">NUESTRO BLOG</h2>
+      <p class="text-metallic-silver max-w-2xl mx-auto">Descubre consejos, tutoriales y las últimas tendencias en tecnología y maquillaje.</p>
+      <div class="w-20 h-1 bg-vibrant-orange mx-auto mt-4"></div>
+    </div>
+
+    <!-- Grid de posts -->
+    <div class="grid md:grid-cols-3 gap-8">
+      <!-- Blog Post 1 -->
+      <div class="bg-deep-black rounded-lg overflow-hidden shadow-lg">
+        <img src="./assets/blogTecnogloia.jpg" alt="Blog Post" class="w-full h-48 object-cover">
+        <div class="p-6">
+          <span class="text-vibrant-orange text-xs font-bold">TECNOLOGÍA</span>
+          <h3 class="font-bold text-lg mt-2 mb-3">Los 5 mejores gadgets para 2023</h3>
+          <p class="text-metallic-silver text-sm mb-4">Descubre los dispositivos más innovadores que están definiendo el panorama tecnológico este año.</p>
+          <div class="flex justify-between items-center">
+            <span class="text-metallic-silver text-xs">15 Junio 2023</span>
+            <a href="#" class="text-vibrant-orange text-xs font-bold hover:underline">Leer Más</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Blog Post 2 -->
+      <div class="bg-deep-black rounded-lg overflow-hidden shadow-lg">
+        <img src="./assets/blogmaquillaje.jpg" alt="Blog Post" class="w-full h-48 object-cover">
+        <div class="p-6">
+          <span class="text-metallic-silver text-xs font-bold">MAQUILLAJE</span>
+          <h3 class="font-bold text-lg mt-2 mb-3">Tendencias de maquillaje para otoño</h3>
+          <p class="text-metallic-silver text-sm mb-4">Los looks más destacados para esta temporada y cómo adaptarlos a tu estilo personal.</p>
+          <div class="flex justify-between items-center">
+            <span class="text-metallic-silver text-xs">3 Junio 2023</span>
+            <a href="#" class="text-vibrant-orange text-xs font-bold hover:underline">Leer Más</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Blog Post 3 -->
+      <div class="bg-deep-black rounded-lg overflow-hidden shadow-lg">
+        <img src="./assets/Blogropa.jpg" alt="Blog Post Ropa" class="w-full h-48 object-cover">
+        <div class="p-6">
+          <span class="text-vibrant-orange text-xs font-bold">ROPA</span>
+          <h3 class="font-bold text-lg mt-2 mb-3">Tendencias de moda para esta temporada</h3>
+          <p class="text-metallic-silver text-sm mb-4">Descubre los estilos y prendas que marcarán tendencia este año para renovar tu guardarropa con estilo.</p>
+          <div class="flex justify-between items-center">
+            <span class="text-metallic-silver text-xs">22 Mayo 2023</span>
+            <a href="#" class="text-vibrant-orange text-xs font-bold hover:underline">Leer Más</a>
+          </div>
+        </div>
+      </div>
+    </div> <!-- cierre del grid -->
+
+    <!-- Botón centrado -->
+    <div class="text-center mt-12">
+      <a href="#" class="orange-btn text-white px-8 py-3 rounded-lg font-bold inline-block">Ver Todos los Artículos</a>
+    </div>
+  </div>
+</section>
+
+
+        <!-- Newsletter Popup -->
+        <div id="newsletter-popup" class="fixed bottom-4 right-4 bg-deep-black border border-vibrant-orange p-6 rounded-lg shadow-xl max-w-xs hidden">
+            <div class="flex justify-between items-start mb-4">
+                <h3 class="font-bold text-lg">¡No te pierdas nuestras ofertas!</h3>
+                <button id="close-popup" class="text-metallic-silver hover:text-vibrant-orange">
+                <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <p class="text-metallic-silver text-sm mb-4">
+                Suscríbete a nuestro newsletter y conoce nuestras ofertas y productos de moda.
+            </p>
+            <form id="popup-newsletter-form" class="flex flex-col">
+                <p id="popup-newsletter-message" class="hidden bg-[#FF6600] text-white px-4 py-2 rounded text-center mb-2 font-semibold">
+                ¡Suscripción exitosa!
+                </p>
+
+                <input id="popup-newsletter-email" type="email" placeholder="Tu correo electrónico"
+                class="bg-gray-900 text-white px-4 py-2 rounded mb-2 focus:outline-none focus:ring-1 focus:ring-vibrant-orange">
+                <button type="submit" class="orange-btn text-white py-2 rounded font-bold">Suscribirme</button>
+            </form>
+        </div>
+
+
+    <!-- Footer -->
+    <footer class="bg-black py-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <!-- Logo and Social -->
+                <div>
+                   <div class="flex items-center mb-4">
+                        <span class="text-metallic-silver text-2xl ml-1">
+                            to<span class="text-vibrant-orange">11</span>ce
+                        </span>
+                    </div>
+                    <p class="text-metallic-silver text-sm mb-4">Innovación y estilo en un solo lugar.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-metallic-silver hover:text-vibrant-orange transition"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-metallic-silver hover:text-vibrant-orange transition"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-metallic-silver hover:text-vibrant-orange transition"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-metallic-silver hover:text-vibrant-orange transition"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-bold text-lg mb-4 text-white">ENLACES RÁPIDOS</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-metallic-silver hover:text-vibrant-orange transition text-sm">Inicio</a></li>
+                        <li><a href="#catalog" class="text-metallic-silver hover:text-vibrant-orange transition text-sm">Catálogo</a></li>
+                        <li><a href="#about" class="text-metallic-silver hover:text-vibrant-orange transition text-sm">Nosotros</a></li>
+                        <li><a href="#blog" class="text-metallic-silver hover:text-vibrant-orange transition text-sm">Blog</a></li>
+                        <li><a href="#contact" class="text-metallic-silver hover:text-vibrant-orange transition text-sm">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Customer Service -->
+                <div>
+                    <h4 class="font-bold text-lg mb-4 text-white">ATENCIÓN AL CLIENTE</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-metallic-silver hover:text-vibrant-orange transition text-sm">Mi Cuenta</a></li>
+                        <li><a href="#faq" class="text-metallic-silver hover:text-vibrant-orange transition text-sm">Preguntas Frecuentes</a></li>
+                        <li><a href="#" class="text-metallic-silver hover:text-vibrant-orange transition text-sm">Política de Privacidad</a></li>
+                        <li><a href="#" class="text-metallic-silver hover:text-vibrant-orange transition text-sm">Términos y Condiciones</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="font-bold text-lg mb-4 text-white">CONTACTO</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-start text-metallic-silver text-sm">
+                            <i class="fas fa-map-marker-alt mt-1 mr-3 text-vibrant-orange"></i> Globally Connected
+                        </li>
+                        <li class="flex items-start text-metallic-silver text-sm">
+                            <i class="fas fa-phone-alt mt-1 mr-3 text-vibrant-orange"></i>+51 932-527-611
+                        </li>
+                        <li class="flex items-start text-metallic-silver text-sm">
+                            <i class="fas fa-envelope mt-1 mr-3 text-vibrant-orange"></i>tikky.shoppe@gmail.com
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-metallic-silver pt-8 text-center">
+                <p class="text-metallic-silver text-sm">&copy; 2025 to11ce. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+   <script src="app.js"></script>
+</body>
+</html>
